@@ -1,0 +1,1 @@
+Contains extra content used for analyzing different frameworks and documentations using AI
